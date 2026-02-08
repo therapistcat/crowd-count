@@ -1,0 +1,11 @@
+kagglehub
+flask
+torch>=1.8.0
+torchvision>=0.9.0
+numpy
+opencv-python
+scipy
+h5py
+pillow
+matplotlib
+tqdm    
